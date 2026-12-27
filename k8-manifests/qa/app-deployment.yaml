@@ -17,7 +17,7 @@ spec:
       - name: dockerhub-regcred
       containers:
       - name: nodejs-app
-        image: 12karthik02/my-project:91d442a823cd89a14e3cdf15ae5ace2fa1e19faa
+        image: 12karthik02/my-project:846492676057e0d68ece81dd99a7e5bbd5996bd1
         ports:
         - containerPort: 5000
         env:
@@ -38,8 +38,5 @@ spec:
             secretKeyRef:
               name: mysql-secret
               key: MYSQL_PASSWORD
-        - name: DATABASE_URL
-          valueFrom:
-            secretKeyRef:
-              name: mysql-secret
-              key: DATABASE_URL
+        - name: DB_ALLOW_PUBLIC_KEY_RETRIEVAL
+          value: "true"
