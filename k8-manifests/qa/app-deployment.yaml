@@ -38,8 +38,5 @@ spec:
             secretKeyRef:
               name: mysql-secret
               key: MYSQL_PASSWORD
-        - name: DATABASE_URL
-          valueFrom:
-            secretKeyRef:
-              name: mysql-secret
-              key: DATABASE_URL
+        - name: DB_ALLOW_PUBLIC_KEY_RETRIEVAL
+          value: "true"
