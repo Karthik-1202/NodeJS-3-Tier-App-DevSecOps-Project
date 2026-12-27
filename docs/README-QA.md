@@ -351,6 +351,11 @@ cd C:\actions-runner
 
 Wait for `Listening for Jobs`, and leave the window open.
 
+To run the job in detached mode run the below cmd in powershell and close the terminal
+
+```powershell
+Start-Process -FilePath ".\run.cmd" -WorkingDirectory $PWD -WindowStyle Hidden
+```
 ### Check it
 
 Under **Settings > Actions > Runners**, it should be **Idle** with these labels: `self-hosted`, `Windows`, `X64` and `minikube-windows-runner`. They must match the deploy job:
@@ -361,7 +366,7 @@ runs-on: [self-hosted, windows, x64, minikube-windows-runner]
 
 ### Stop it
 
-Press **Ctrl+C** in its window, or run this from another PowerShell window:
+Press **Ctrl+C** in its window, or run this from another PowerShell window if runner was triggered to run in background:
 
 ```powershell
 Stop-Process -Name "Runner.Listener" -Force
