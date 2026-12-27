@@ -1,4 +1,4 @@
-name: Enterprise DevSecOps CICD pipeline
+name: Enterprise DevSecOps CICD QA pipeline
 on: 
   workflow_dispatch:
   push:
