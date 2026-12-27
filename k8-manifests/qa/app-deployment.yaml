@@ -17,7 +17,7 @@ spec:
       - name: dockerhub-regcred
       containers:
       - name: nodejs-app
-        image: 12karthik02/my-project:a289ba98dbeaac24d2efec0e6f28219760cf72b4
+        image: 12karthik02/my-project:e2df476e89dd3ca4381a1ec4256adc638c0b1a34
         ports:
         - containerPort: 5000
         env:
